@@ -1,0 +1,8 @@
+{
+  "name": "qwen-quota-addon",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Show Qwen Chat weekly subscription quota in the Qwen Code terminal footer",
+  "engines": { "node": ">=22.4.0" },
+  "scripts": { "test": "node --test" }
+}

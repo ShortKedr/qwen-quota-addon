@@ -1,0 +1,7 @@
+/dist/
+/node_modules/
+.qwen/
+/quota/
+/test/.tmp-*/
+__pycache__/
+*.pyc
